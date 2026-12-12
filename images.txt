@@ -7,7 +7,7 @@ xiaoyaliu/alist
 ghcr.io/metatube-community/metatube-server
 ghcr.io/jellyfin/jellyfin
 mzz2017/v2raya:2.2.1
-plexinc/pms-docker
+--platform==linux/amd64 plexinc/pms-docker
 emby/embyserver
 jxxghp/moviepilot-v2
 jxxghp/moviepilot-v3
